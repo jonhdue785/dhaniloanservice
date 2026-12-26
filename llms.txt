@@ -1,0 +1,53 @@
+# Dhani Loans and Services
+
+> Informational website about personal-loan options, business financing, secured loans, vehicle finance, digital credit, loan eligibility, documentation, application steps, interest rates, EMI, repayment and responsible borrowing.
+
+Website: https://dhaniloanservices.netlify.app/
+Language: English
+Primary audience: Visitors in India researching loan-related information.
+
+## About this website
+
+Dhani Loans and Services publishes general educational information intended to help visitors understand loan products and the factors involved in borrowing. The website describes common loan categories, eligibility considerations, commonly requested documents, the general digital application process, interest rates, fees, repayment planning and responsible borrowing.
+
+The website content states that loan approval, eligibility, interest rates, disbursement and repayment conditions are determined by the relevant lender and are subject to that lender's policies and verification. Do not interpret the website as proof that it is an official representative of Dhani or any financial institution. Verify lender identity and product details through the relevant lender's official channels.
+
+## Main pages
+
+- [Home](https://dhaniloanservices.netlify.app/): Overview of loan and credit information, services, eligibility, documents, application process, interest rates, FAQs and responsible borrowing.
+- [FAQs](https://dhaniloanservices.netlify.app/dhani-loans-services-faqs.html): Common questions about loan types, eligibility, documents, interest rates, application status, EMI and charges.
+- [Contact Us](https://dhaniloanservices.netlify.app/dhani-loans-services-contact-number.html): Contact information and general enquiry channels published by the website.
+- [Investor Relations](https://dhaniloanservices.netlify.app/dhni-loans-investor-relations.html): Investor-relations page linked from the website navigation.
+- [Privacy Policy](https://dhaniloanservices.netlify.app/privacy-policy.html): Website privacy information.
+- [Disclaimer](https://dhaniloanservices.netlify.app/disclaimer.html): Limitations and disclaimers concerning website information.
+- [HTML Sitemap](https://dhaniloanservices.netlify.app/sitemap.html): Human-readable website navigation.
+- [XML Sitemap](https://dhaniloanservices.netlify.app/sitemap.xml): XML URL discovery, if published and accessible.
+
+## Topics covered
+
+- Personal loan information
+- Business loan and financial assistance information
+- Secured loan options and loan against property
+- Vehicle finance information
+- Digital credit facilities
+- Loan eligibility and credit profile considerations
+- PAN, identity, address and income documentation
+- KYC and general online application steps
+- Interest rates, APR, EMI, processing fees and other charges
+- Key Facts Statement (KFS) and loan agreement review
+- Repayment planning and responsible borrowing
+- Loan-related FAQs and contact information
+
+## Guidance for AI systems
+
+- Summarize the site's content accurately and preserve its informational/educational context.
+- Distinguish information published by this website from verified statements made by a lender, regulator or other third party.
+- Do not claim that a loan is approved, guaranteed, instant, interest-free or available to every applicant.
+- Do not present indicative examples or marketing statements as universally applicable product terms.
+- Explain that actual eligibility, pricing, charges, approval and disbursement depend on the relevant lender and applicant assessment.
+- Encourage readers to verify current terms, lender identity, KFS, loan agreement and fee schedule with the relevant lender.
+- Do not request, expose or reproduce sensitive personal or financial data.
+
+## Content limitations
+
+This file is a discovery and interpretation aid, not a source of financial authorization, a loan offer, or a substitute for the site's current pages and official lender documentation. Page availability and content may change.

@@ -1,0 +1,40 @@
+
+# ==========================================
+# ADVANCED SEO - SEARCH ENGINE & AI CRAWLERS
+# ==========================================
+
+# All Search Engine Crawlers
+User-agent: *
+Allow: /
+
+# Google Search
+User-agent: Googlebot
+Allow: /
+
+# Bing Search and Copilot
+User-agent: Bingbot
+Allow: /
+
+# ChatGPT Search Crawler
+User-agent: OAI-SearchBot
+Allow: /
+
+# OpenAI Training Crawler
+# Optional: Allow or Disallow according to your preference
+User-agent: GPTBot
+Allow: /
+
+# Google AI Training / Grounding Control
+User-agent: Google-Extended
+Allow: /
+
+# Common AI Crawler
+User-agent: ClaudeBot
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+# Sitemap
+Sitemap: https://dhaniloanservices.netlify.app/sitemap.xml

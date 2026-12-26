@@ -1,0 +1,20 @@
+
+/* TEAM */
+Website Name: Dhani Loan Services
+Website: https://dhaniloanservices.netlify.app/
+Website Type: Financial Information Website
+Development: Web Development Team
+Technology: HTML5, CSS3, JavaScript, Bootstrap
+
+/* SITE */
+Language: English
+Platform: Netlify
+Standards: HTML5, CSS3, SEO Best Practices
+Mobile Friendly: Yes
+
+/* CONTENT */
+Content: Loan Information, FAQs, Customer Support
+Privacy: https://dhaniloanservices.netlify.app/privacy-policy.html
+
+/* THANKS */
+Thanks to all contributors and visitors.
